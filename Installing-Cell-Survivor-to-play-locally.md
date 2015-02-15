@@ -39,7 +39,7 @@ B. Installing Cell Survivor to play on a Mac
 C. Tinkering with Cell Survivor: Installing the development environment
 =======================================================================
 
-If you would like to learn how Cell Survivor works, or change the way it works, or learn how to create your own computer game, then follow the intructions below. We will be installing ‘Sublime Text 2’ which is free to try, and installing some other development tools which are free to use. You will need a good Internet connection to complete these steps, but after that you will be able to change the Cell Survivor program and rebuild it without needing an Internet connection.
+If you would like to learn how Cell Survivor works, or change the way it works, or learn how to create your own computer game, then follow the intructions below. You will need to install ‘Sublime Text 2’ (which is free to try), and some other development tools (all are free to use), so you will need administrator access to your computer. You will also need a good Internet connection to complete these steps, but after that you will be able to modify your copy of the Cell Survivor game without needing an Internet connection.
 
 
 
